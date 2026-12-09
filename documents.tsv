@@ -1,0 +1,30 @@
+D1	Information retrieval systems use inverted indexes for efficient search
+D2	The vector space model represents documents and queries as vectors
+D3	Boolean retrieval uses AND OR and NOT operators
+D4	TF IDF measures the importance of terms in documents
+D5	Search engines rank documents according to their relevance
+D6	BM25 is a ranking function used in information retrieval
+D7	Neural information retrieval uses deep learning models
+D8	Dense retrieval represents queries and documents using embeddings
+D9	Vector databases support similarity search over embeddings
+D10	Search engines use inverted indexes to retrieve documents efficiently
+D11	TF IDF weighting combines term frequency and inverse document frequency to score documents
+D12	Cosine similarity measures the angle between document vectors and query vectors
+D13	Inverted indexes map terms to postings lists containing document identifiers and frequencies
+D14	BM25 improves TF IDF ranking by applying term frequency saturation and length normalization
+D15	Boolean search returns exact matches without ranking documents by relevance score
+D16	Semantic search relies on dense vector embeddings to capture query meaning beyond keywords
+D17	Information retrieval models evaluate relevance between user queries and indexed documents
+D18	Hybrid search combines sparse lexical TF IDF retrieval with dense neural embeddings
+D19	Preprocessing steps such as tokenization stopword removal and stemming normalize index terms
+D20	Query expansion improves recall in information retrieval systems using related terms
+D21	Document frequency counts how many documents in the collection contain a given term
+D22	Web search engines index billions of documents and rank search results quickly
+D23	Sparse retrieval methods like TF IDF and BM25 rely on exact term matching
+D24	Embedding models transform text documents into dense vectors for similarity search
+D25	Vector search engines use approximate nearest neighbor algorithms over dense embeddings
+D26	blockchain alpha beta gamma delta epsilon zeta eta theta iota kappa lambda
+D27	blockchain blockchain blockchain alpha beta gamma delta epsilon zeta eta theta iota
+D28	blockchain blockchain blockchain blockchain blockchain blockchain blockchain blockchain blockchain blockchain alpha beta
+D29	blockchain blockchain blockchain ledger node hash
+D30	blockchain blockchain blockchain ledger node hash merkle nonce consensus protocol peer shard epoch slot quorum validator mint fork wallet signature vault escrow oracle rollup finality slashing beacon mempool client relay gossip subnet enclave alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu nu xi omicron pi rho sigma tau upsilon phi chi psi omega stone river cloud
